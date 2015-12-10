@@ -7,16 +7,11 @@
 
 <h3>We Have Cookies!!!!</h3>
   
-    </div>
-   </div>
- 
-   <div class="container"
-   
-  <p>apply for the auth and my zipfile1
+ <p>apply for the auth and my zipfile1
 
 
 
-   </div>
+  
 
 
 
