@@ -9,7 +9,7 @@
   
  <p>apply for the auth and my zipfile1
 
-<img src="http://cryptorials.io/how-to-use-bitcoin-anonymously/">
+
 
 
 
