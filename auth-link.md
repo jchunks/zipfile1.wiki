@@ -1,5 +1,5 @@
 <div>
- <h1>click edit this page to get to the auth link then highlight it copy and paste
+ <h1>link is below this
 
 
 
