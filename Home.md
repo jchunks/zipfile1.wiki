@@ -3,7 +3,7 @@
     <div class="container">
 
   <h1>Join The Chunk</h1>
- <p><a href="#"
+ <p><a href="#"-jchunks"
 
 <h3>We Have Cookies!!!!</h3>
   
@@ -15,16 +15,16 @@
 .jumbotron h1 {
   color: red;
   font-family: 'Shift', sans-serif;
-  font-size: px60;
+  font-size: 60px;
 }
-      
-  </div> 
+       </div> 
+   <div class="container"
+   
+ 
 
 
 
-
-
-
+   </div>
 
 
 
