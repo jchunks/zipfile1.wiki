@@ -9,15 +9,7 @@
   
     </div>
    </div>
-
-<div>
-
-.jumbotron h1 {
-  color: red;
-  font-family: 'Shift', sans-serif;
-  font-size: 60px;
-}
-       </div> 
+ 
    <div class="container"
    
   <p>apply for the auth and my zipfile1
