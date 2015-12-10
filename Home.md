@@ -3,7 +3,7 @@
     <div class="container">
 
   <h1>Join The Chunk</h1>
- <a href="#"-jchunks"
+-jchunks
 
 <h3>We Have Cookies!!!!</h3>
   
@@ -20,7 +20,7 @@
        </div> 
    <div class="container"
    
- 
+  <p>apply for the auth and my zipfile1
 
 
 
