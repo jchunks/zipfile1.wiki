@@ -3,7 +3,7 @@
     <div class="container">
 
   <h1>Join The Chunk</h1>
- <p><a href="#"-jchunks"
+ <a href="#"-jchunks"
 
 <h3>We Have Cookies!!!!</h3>
   
